@@ -1,0 +1,93 @@
+#根据实际的场景环境，自定义地图中的区域，可以添加任意个区域，注意和大模型的地图映射保持一致即可
+#According to the actual scene environment, customize the areas in the map. You can add any number of areas, just make sure they are consistent with the map mapping of the large model
+#地图映射Map mapping
+common_map_areas: #常规导航 common navigation
+  A: 
+    name: '茶水间'
+    position:
+      x: 3.1940367221832275
+      y: -3.0120983123779297
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.9999730161268379
+      w: 0.00734622475798513
+
+  B: 
+    name: '厨房'
+    position:
+      x: 2.446000337600708
+      y: 1.607529878616333
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: -0.7275871273876855
+      w: 0.68601528558752
+
+
+  C: 
+    name: '办公室'
+    position:
+      x: 0.7781724333763123
+      y: -1.5857666730880737
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: -0.687184154749851
+      w: 0.7264832671581176
+
+
+
+#此处可新增添加区域对应的栅格地图坐标点，注意和上面格式保持一致
+#Here, you can add the raster map coordinate points corresponding to the added area. Please note that the format should be consistent with the above
+road_net_map_areas: #路网导航 road network navigation
+  D: 
+    name: '五金店'
+    position:
+      x: 0.744
+      y: 1.345
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: -0.722
+      w: 0.692
+
+  E: 
+    name: '教学楼'
+    position:
+      x: 2.229278564453125
+      y: -0.5782679915428162
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: -0.999210671704489
+      w: 0.03972447044157906
+
+  F: 
+    name: '学校'
+    position:
+      x: 1.520
+      y: 0.124
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.093
+      w: 0.996
+
+  G: 
+    name: '工地'
+    position:
+      x: 2.566
+      y: -0.213
+      z: 0.0
+    orientation:
+      x: 0.0
+      y: 0.0
+      z: 0.999
+      w: 0.036

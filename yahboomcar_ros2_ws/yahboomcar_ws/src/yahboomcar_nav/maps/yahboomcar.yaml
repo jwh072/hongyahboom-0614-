@@ -1,0 +1,6 @@
+image: /home/jetson/yahboomcar_ros2_ws/yahboomcar_ws/src/yahboomcar_nav/maps/yahboomcar.pgm
+resolution: 0.050000
+origin: [-5.852590, -12.876520, 0.0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196

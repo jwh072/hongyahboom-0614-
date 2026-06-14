@@ -1,0 +1,25 @@
+midline_points:
+  start_point:
+    x: 353
+    y: 479
+  end_point:
+    x: 341
+    y: 406
+  mid_distance:
+  - 200
+  - 40
+leftline_points:
+  start_point:
+    x: 117
+    y: 355
+  end_point:
+    x: 25
+    y: 421
+rightline_points:
+  start_point:
+    x: 567
+    y: 349
+  end_point:
+    x: 626
+    y: 387
+midline_length: 90

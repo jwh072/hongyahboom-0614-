@@ -1,0 +1,3 @@
+geometry_msgs/PoseStamped start_pose
+geometry_msgs/PoseStamped goal_pose
+bool cancel_nav

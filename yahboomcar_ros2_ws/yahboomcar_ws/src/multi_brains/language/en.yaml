@@ -1,0 +1,19 @@
+#system logs
+"action_service_started": "Action service started..."
+"goal_rejected": "Goal rejected!"
+"interrupt_1": "Wake-up detected current action interrupted"
+"debug_log_1": "Entered action execution callback preparing to execute action list {actions}"
+"navigation_5": "Robot feedback: Execution navigation({point_name}) canceled"
+"navigation_4": "Robot feedback: Execution navigation({point_name}) failed"
+"navigation_3": "Robot feedback: Execution navigation({point_name}) failed target point does not exist"
+"navigation_2": "Robot feedback: Execution navigation({point_name}) completed"
+"finish_task": "Robot feedback: Tracking task completed"
+"action_feedback_dist": "Robot feedback: Detected distance is {action_name} meters"
+system_log_1: "No operation, no feedback."
+system_log_2: "The exit action executes the callback function."
+system_log_3: "Decision-making level planning: {decision_plan}"
+
+#response logs for each action
+"action_feedback_1": "Robot feedback: Execution {action_name} completed"
+"action_feedback_2": "Robot feedback: Failed to execute {action_name}"
+"image_feedback": "Robot image feedback complete"

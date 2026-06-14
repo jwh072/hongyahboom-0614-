@@ -1,0 +1,25 @@
+auto_drive:                        
+  ros__parameters:
+    turn_radius: 0.4      # 转弯半径Turning radius
+    drive_speed: 0.15        # 行驶速度Driving speed
+    angular_speed: -0.80       # 角速度大小 Angular speed
+    duration: 3.8               # 转向时间
+    cooldown_time: 3.0          # 路标识别事件响应时间间隔（秒）Road sign recognition event response time interval (seconds)
+    DEBUG_MODE_4: True         #显示左右车道参考线 Display left and right lane reference lines.
+    START_AutoDrive: True
+
+    #直线保持PID参数Linear_PID parameters
+    Kp: -1.0
+    Ki: 0.0
+    Kd: -0.1
+    #左右车道保持PID参数Lane_PID parameters
+    Kp_1: -0.45
+    Ki_1: 0.0
+    Kd_1: 0.0
+    min_error_angular: 0.03      #直线保持最小角度调整阈值Maintain the minimum Angle adjustment threshold of the straight line
+    max_integral: 1000.0         #积分限幅Integral limit
+    image_size: [640, 480]
+    
+    roadnet_file: ""
+    initial_error: 2.60         # 零偏误差误的零偏值Zero-offset error 
+

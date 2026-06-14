@@ -1,0 +1,19 @@
+#system logs
+"action_service_started": "动作服务已启动..."
+"goal_rejected": "目标被拒绝！"
+"interrupt_1": "检测到唤醒，已中断当前动作"
+"debug_log_1": "进入动作执行回调函数，准备执行动作列表：{actions}"
+"navigation_5": "机器人反馈:执行navigation({point_name})取消"
+"navigation_4": "机器人反馈:执行navigation({point_name})失败"
+"navigation_3": "机器人反馈:执行navigation({point_name})失败，目标点不存在"
+"navigation_2": "机器人反馈:执行navigation({point_name})完成"
+"finish_task": "机器人反馈:执行追踪任务完成"
+"action_feedback_dist": "机器人反馈:检测到距离为{action_name}米"
+system_log_1: "空操作无反馈"
+system_log_2: "退出动作执行回调函数"
+system_log_3: "决策层规划: {decision_plan}"
+
+#response logs for each action
+"action_feedback_1": "机器人反馈:执行{action_name}完成"
+"action_feedback_2": "机器人反馈:执行{action_name}失败"
+"image_feedback": "机器人图像反馈完成"

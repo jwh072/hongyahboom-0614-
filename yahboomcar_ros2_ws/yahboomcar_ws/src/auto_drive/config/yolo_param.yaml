@@ -1,0 +1,27 @@
+#路标检测推理参数
+sign_detection:
+  model_path: '/home/jetson/yahboomcar_ros2_ws/yahboomcar_ws/src/auto_drive/tools/sign_model.engine'
+  conf: 0.92                                                                            #设置检测的最小置信度阈值。 将忽略置信度低于此阈值的检测到的对象。 调整此值有助于减少误报。
+  iou: 0.7                                                                              #用于非极大值抑制 (NMS) 的重叠阈值。较低的值会通过消除重叠的框来减少检测结果
+  rect: True                                                                            #如果启用，则对图像较短的一边进行最小填充，直到可以被步长整除，以提高推理速度。
+  half: True                                                                            #如果启用，则使用半精度推理，可以加快在支持的 GPU 上的模型推理速度，同时对准确性的影响极小。
+  device: "cuda:0"                                                                                           #推理设备
+  batch : 50                                                                                        #批处理大小,更大的批处理大小可以提供更高的吞吐量，从而缩短推理所需的总时间。
+  max_det : 4                                                                                    #最多检测的物体数
+  augment : False                                                                                #启用测试时增强 (TTA) 进行预测，可能会提高检测的鲁棒性，但会降低推理速度。
+  verbose : False                                                                                #是否在终端输出推理的详细信息。
+  classes : [0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13]
+
+line_detection:
+#车道线检测推理参数
+  model_path: '/home/jetson/yahboomcar_ros2_ws/yahboomcar_ws/src/auto_drive/tools/lane_V6.engine'
+  conf: 0.5                                                                            #设置检测的最小置信度阈值。 将忽略置信度低于此阈值的检测到的对象。 调整此值有助于减少误报。
+  iou: 0.6                                                                             #用于非极大值抑制 (NMS) 的重叠阈值。较低的值会通过消除重叠的框来减少检测结果
+  rect: True                                                                           #如果启用，则对图像较短的一边进行最小填充，直到可以被步长整除，以提高推理速度。
+  half: True                                                                           #如果启用，则使用半精度推理，可以加快在支持的 GPU 上的模型推理速度，同时对准确性的影响极小。
+  device: "cuda:0"                                                                                           #推理设备
+  batch : 50                                                                                        #批处理大小,更大的批处理大小可以提供更高的吞吐量，从而缩短推理所需的总时间。
+  max_det : 4                                                                                    #最多检测的物体数
+  augment : False                                                                                #启用测试时增强 (TTA) 进行预测，可能会提高检测的鲁棒性，但会降低推理速度。
+  verbose : False                                                                                #是否在终端输出推理的详细信息。
+  

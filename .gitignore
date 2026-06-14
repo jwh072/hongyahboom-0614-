@@ -1,0 +1,32 @@
+# ROS2 generated folders
+build/
+install/
+log/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Git folders inside copied projects
+.git/
+
+# Large binaries / models / compiled files
+*.whl
+*.pth
+*.pt
+*.onnx
+*.engine
+*.pb
+*.dat
+*.so
+*.o
+*.a
+*.mkv
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.tar
+*.gz
